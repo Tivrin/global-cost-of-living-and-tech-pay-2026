@@ -44,7 +44,7 @@
 
 ## Methodology & Caveats
 
-- Compensation figures represent full-time annual base/stated-pay midpoint medians calibrated against direct-employer career-site postings indexed on [Tivrin](https://tivrin.com) (`600,000+` open roles across `33,000+` employers). Public-company RSU grants and discretionary bonuses can push total compensation significantly higher in US, Singapore, London, and Tier-1 Bengaluru tech employers.
+- Compensation figures represent full-time annual base/stated-pay midpoint medians calibrated against direct-employer career-site postings indexed on [Tivrin](https://tivrin.com) (`465,000+` open roles across `34,000+` employers in `21+` global markets). Public-company RSU grants and discretionary bonuses can push total compensation significantly higher in US, Singapore, London, and Tier-1 Bengaluru tech employers.
 - Tax estimates assume a single tax resident filing standard 2026 schedules (India FY 2026-27 New Tax Regime, 0% UAE/Saudi personal income tax, 0% Washington state income tax in Seattle, UK Income Tax + National Insurance, Singapore IRAS EP holder, Germany Steuerklasse I, Ontario+Federal Canada).
 - For individualized 4-year RSU, signing bonus, and multi-currency comparisons, use [Tivrin Global Offer Compare](https://tivrin.com/tools/offer-compare) or query live stated-pay benchmarks via [Tivrin Public MCP](https://tivrin.com/mcp/public).
 

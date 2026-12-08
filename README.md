@@ -5,7 +5,7 @@
 
 Open **2026 CSV + JSON dataset** and zero-dependency Python analyzer comparing employer-stated **Tech (Software Engineering)** and **Finance** pay bands, 2026 effective tax rates, central 1BHK rent, non-rent living costs, PPP index, and **monthly net savings power** across **16 global career hubs**.
 
-Maintained by [Tivrin](https://tivrin.com) (`600,000+` open roles across `33,000+` employers' direct career sites).
+Maintained by [Tivrin](https://tivrin.com) (`465,000+` open roles across `34,000+` employers in `21+` global markets).
 
 ---
 
@@ -77,6 +77,8 @@ print(df.sort_values("swe_senior_savings_monthly_usd", ascending=False)[["hub", 
 - **4-Year Multi-Currency Offer Compare (RSU + Tax + Scripts):** https://tivrin.com/tools/offer-compare
 - **India FY 2026-27 CTC to In-Hand Salary Calculator:** https://tivrin.com/tools/salary-calculator
 - **Multi-Currency Hike & Real Raise Calculator:** https://tivrin.com/tools/salary-hike
+- **2026 Global Hiring Pulse Report:** https://tivrin.com/reports/hiring-pulse-2026
+- **1-Click Career-Portal Autofill Extension:** https://tivrin.com/extension · **Download Apps:** https://tivrin.com/download
 - **Live Stated-Pay Benchmarks API (Zero Auth):** https://tivrin.com/api/public/salary-benchmarks
 - **Public Zero-Auth MCP Server (`io.github.Tivrin/tivrin-mcp-server`):** https://tivrin.com/mcp/public
 - **OpenAPI 3.1 Specification:** https://tivrin.com/openapi.json
