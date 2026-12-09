@@ -5,7 +5,7 @@
 
 Open **2026 CSV + JSON dataset** and zero-dependency Python analyzer comparing employer-stated **Tech (Software Engineering)** and **Finance** pay bands, 2026 effective tax rates, central 1BHK rent, non-rent living costs, PPP index, and **monthly net savings power** across **16 global career hubs**.
 
-Maintained by [Tivrin](https://tivrin.com) (`465,000+` open roles across `34,000+` employers in `21+` global markets).
+Maintained by [Tivrin](https://tivrin.com) (`500,000+` open roles across `34,000+` employers in `21+` global markets).
 
 ---
 
@@ -83,6 +83,15 @@ print(df.sort_values("swe_senior_savings_monthly_usd", ascending=False)[["hub", 
 - **Public Zero-Auth MCP Server (`io.github.Tivrin/tivrin-mcp-server`):** https://tivrin.com/mcp/public
 - **OpenAPI 3.1 Specification:** https://tivrin.com/openapi.json
 - **Companion Stated-Salary Dataset:** [Tivrin/global-salary-benchmarks-2026](https://github.com/Tivrin/global-salary-benchmarks-2026)
+
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **ATS Resume vs JD Match:** [tivrin.com/tools/jd-match](https://tivrin.com/tools/jd-match)
+- **ATS Resume Score:** [tivrin.com/tools/resume-score](https://tivrin.com/tools/resume-score)
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** [Connector Docs](https://tivrin.com/connector) (`npx -y github:Tivrin/tivrin-mcp-server` or `https://tivrin.com/mcp/public`)
 
 ## License
 

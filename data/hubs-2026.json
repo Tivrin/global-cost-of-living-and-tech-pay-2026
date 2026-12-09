@@ -5,7 +5,7 @@
     "generated_at": "2026-12-05T00:00:00Z",
     "hub_count": 16,
     "license": "MIT",
-    "methodology": "Annual cash/stated-pay midpoint medians derived from employer-stated direct career-site job postings indexed on Tivrin (465,000+ open roles across 34,000+ employers in 21+ global markets), paired with 2026 single-filer statutory effective tax rates, central 1BHK apartment rent medians, and single-adult non-rent living costs.",
+    "methodology": "Annual cash/stated-pay midpoint medians derived from employer-stated direct career-site job postings indexed on Tivrin (500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets), paired with 2026 single-filer statutory effective tax rates, central 1BHK apartment rent medians, and single-adult non-rent living costs.",
     "fx_basis": "Approximate 2026 market reference rates for cross-hub USD normalization; native currency values are canonical.",
     "live_tools": {
       "offer_compare": "https://tivrin.com/tools/offer-compare",
